@@ -1,0 +1,8 @@
+name = "phase6-dashboard"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+main = ".svelte-kit/cloudflare/_worker.js"
+
+[assets]
+directory = ".svelte-kit/cloudflare"
+binding = "ASSETS"

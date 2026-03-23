@@ -1,0 +1,13 @@
+!.env.example
+.claude/
+.mcp.json
+.env
+.env.*
+.svelte-kit
+.work/
+.wrangler
+build
+node_modules
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+

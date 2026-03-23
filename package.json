@@ -1,0 +1,31 @@
+{
+	"name": "phase6-dashboard",
+	"version": "0.0.1",
+	"description": "Parent-facing dashboard for Phase6 vocabulary training progress",
+	"license": "MIT",
+	"author": "Jochen Seeber",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/jochenseeber/phase6-dashboard.git"
+	},
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-cloudflare": "^7.2.6",
+		"@sveltejs/kit": "^2.50.1",
+		"@sveltejs/vite-plugin-svelte": "^6.2.4",
+		"svelte": "^5.49.1",
+		"svelte-check": "^4.3.6",
+		"typescript": "^5.9.3",
+		"vite": "^7.3.1"
+	}
+}
